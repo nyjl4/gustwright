@@ -1,5 +1,11 @@
 # GUSTWRIGHT
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/nyjl4/gustwright/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/nyjl4/gustwright/reward.svg)
+
+Entry for [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200) on make.fun.
+
 **BANK THE WIND. STEAL THE RING.**
 
 Dive through rising thermals to bank GUST, then spend that gust to thread
